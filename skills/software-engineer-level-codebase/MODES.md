@@ -1,6 +1,6 @@
 # Modes
 
-Use [PRINCIPLES.md](PRINCIPLES.md) IDs (`P1`…`P10`) in every finding. Template: [examples/gap-report-template.md](../../examples/gap-report-template.md).
+Use [PRINCIPLES.md](PRINCIPLES.md) IDs (`P1`…`P10`) in every finding. Template: [gap-report-template.md](gap-report-template.md) (shipped inside this skill so user-wide mirrors stay complete).
 
 ---
 

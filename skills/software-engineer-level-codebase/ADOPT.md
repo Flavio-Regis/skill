@@ -8,7 +8,8 @@ First run on a new project. **No large refactors.** Report + optional thin point
 
 Look up (do not ask if found):
 
-- Repo remotes, primary language, lint/test tooling
+- Repo remotes (`git remote -v`), GitHub owner/name via `gh repo view --json nameWithOwner` when available — **never hardcode** a GitHub login from memory
+- Primary language, lint/test tooling
 - `AGENTS.md` / `CLAUDE.md`
 - Domain glossary (`CONTEXT.md` or similar), `docs/adr/`
 - Existing `docs/agents/software-engineer-level-codebase.md` (prior adopt)
@@ -23,7 +24,7 @@ Score P1–P10 for the whole repo (or agreed scope) with status `present` | `par
 
 For each `N/A`, one-line reason tied to **aim** (example: “static brochure site — no auth/money surfaces”).
 
-Use [examples/gap-report-template.md](../../examples/gap-report-template.md).
+Use [gap-report-template.md](gap-report-template.md).
 
 ### 4. Propose local pointer (optional)
 
