@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-13 (intake UX)
+
+- [QUESTION-UI.md](./skills/engineering/software-engineer-level-codebase/QUESTION-UI.md): anti-patterns (no domain laundry lists / “confirm this list”), host honesty when native tool missing, strict chat fallback (2–4 short labels)
+- Q5 risk tiers: **Accept recommended** / **Customize** only; project mapping after Accept
+- SKILL hard rule: no project-specific lists in intake questions
+
 ## 2026-12-13 (later)
 
 - Native question UI for all hosts: [QUESTION-UI.md](./skills/engineering/software-engineer-level-codebase/QUESTION-UI.md) (Cursor `AskQuestion`, Claude `AskUserQuestion`, fallback chat)

@@ -60,11 +60,16 @@ If `docs/agents/software-engineer-level-codebase.md` already has an aim, offer: 
 
 ### Q5 — Risk tiers
 
-**Ask via native question UI.**
+**Ask via native question UI** (picker-only — see [QUESTION-UI.md](QUESTION-UI.md) anti-patterns).
 
-> Confirm human-gated surfaces? Recommended: **data, money, auth/permissions, production migrations, irreversible ops**.
+> Confirm human-gated surfaces?
 
-Options: **Accept recommended** | **Customize (type in chat)**.
+| Option |
+|--------|
+| **Accept recommended: data, money, auth/permissions, production migrations, irreversible ops** |
+| **Customize (type in chat)** |
+
+Do **not** paste project-specific bullets (ticket lifecycle, payments, RLS, …) into this question. Those belong in the adopt/report artifact **after** Accept: map the portable recommended set onto the project’s aim (example: Whoolt → ticket lifecycle / assignment, payments, RLS / service-role, DDL migrations, notification enqueue semantics).
 
 ---
 
