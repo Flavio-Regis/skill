@@ -19,7 +19,7 @@ Canonical source: `https://github.com/Flavio-Regis/skill`
 5. Order: **constrain (lint/API) → clean copyable slop → verification → then** automation talk.
 6. If this skill is ambiguous or you skip a gate: **stop**, propose a fix to this skill in the `skill` repo, then continue.
 
-Load [INTAKE.md](INTAKE.md), then the mode file sections in [MODES.md](MODES.md). Principles live in [PRINCIPLES.md](PRINCIPLES.md). Adopt flow: [ADOPT.md](ADOPT.md).
+Load [INTAKE.md](INTAKE.md), then the mode file sections in [MODES.md](MODES.md). Principles (EN+IT): [PRINCIPLES.md](PRINCIPLES.md). Actionable checklist (EN+IT): [SUGGESTIONS.md](SUGGESTIONS.md). Adopt flow: [ADOPT.md](ADOPT.md).
 
 ## Process
 

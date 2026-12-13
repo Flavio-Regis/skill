@@ -1,97 +1,136 @@
-# skill
+# Skills for software-engineer-level codebases
 
-Canonical skills repo for **Software-Engineer-Level-Codebase** — a portable, question-first standard so AI agents and humans can improve any project consistently, while filling gaps according to each project's **aim**.
+[![Public](https://img.shields.io/badge/github-Flavio--Regis%2Fskill-blue)](https://github.com/Flavio-Regis/skill)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-**GitHub:** https://github.com/Flavio-Regis/skill (private)
+**EN:** Agent skills for real engineers. Raise any repo to a **software-engineer-level** standard that stays safe under AI agents: deep modules, lint ratchets, verification before automation, aim-aware gaps. Question-first. English + Italian.
 
-## Skill
+**IT:** Skill per agenti pensate per ingegneri veri. Porta qualsiasi repo a uno standard **software-engineer-level** sicuro con agenti AI: moduli profondi, ratchet lint, verifica prima dell’automazione, gap consapevoli dell’obiettivo. Question-first. Inglese + italiano.
 
-| Skill | Path |
-|-------|------|
-| `software-engineer-level-codebase` | [`skills/software-engineer-level-codebase/`](./skills/software-engineer-level-codebase/) |
+These skills are small, editable, and composable. They do not take over your whole process. Hack them. Keep control.
 
-## Install
+---
 
-### User-wide (all local Cursor / agent sessions)
+## Installation (30-second setup)
+
+A plugin can update itself. [skills.sh](https://skills.sh)-style installers copy editable files. Prefer one install path so you do not duplicate skills.
+
+### 1. Get the skills
+
+<details>
+<summary><strong>Any agent / Cursor (editable files)</strong></summary>
 
 ```bash
-# clone or pull
-git clone git@github.com:Flavio-Regis/skill.git ~/cursor/skill
-# or: cd ~/cursor/skill && git pull
+npx skills@latest add Flavio-Regis/skill -a cursor
+```
 
-# mirror into Cursor + agents skill roots
-mkdir -p ~/.cursor/skills ~/.agents/skills
-rsync -a --delete ~/cursor/skill/skills/software-engineer-level-codebase/ \
+Or clone + symlink (stays current after `git pull`):
+
+```bash
+git clone https://github.com/Flavio-Regis/skill.git ~/cursor/skill
+cd ~/cursor/skill && ./scripts/link-skills.sh
+```
+
+</details>
+
+<details>
+<summary><strong>Manual rsync</strong></summary>
+
+```bash
+git clone https://github.com/Flavio-Regis/skill.git ~/cursor/skill
+rsync -a --delete ~/cursor/skill/skills/engineering/software-engineer-level-codebase/ \
   ~/.cursor/skills/software-engineer-level-codebase/
-rsync -a --delete ~/cursor/skill/skills/software-engineer-level-codebase/ \
+rsync -a --delete ~/cursor/skill/skills/engineering/software-engineer-level-codebase/ \
   ~/.agents/skills/software-engineer-level-codebase/
 ```
 
-After every update to this repo, re-run the two `rsync` lines.
+</details>
 
-### Per project (optional)
+Install commands are also in [`.agents/install-block.md`](./.agents/install-block.md).
 
-Prefer installing from this repo rather than copying skill source into every git history:
+### 2. Install companions (recommended)
 
-```bash
-# If your environment supports the skills CLI:
-npx skills add Flavio-Regis/skill --skill software-engineer-level-codebase
+This repo does **not** vendor third-party trees. Install:
 
-# Or symlink from a clone:
-ln -s ~/cursor/skill/skills/software-engineer-level-codebase \
-  /path/to/project/.agents/skills/software-engineer-level-codebase
+1. **[mattpocock/skills](https://github.com/mattpocock/skills)** — deepen, grill, TDD, triage ([skills.sh](https://skills.sh/mattpocock/skills))
+2. **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** — frontend craft / DESIGN.md
+3. Design helpers — see [COMPANION-SKILLS.md](./COMPANION-SKILLS.md)
+
+### 3. Run `software-engineer-level-codebase`
+
+In your agent, invoke **`software-engineer-level-codebase`**. First time in a project: mode **`adopt`** (confirm aim → gap matrix, report only).
+
+---
+
+## Why these skills exist
+
+### #1: The agent shipped slop into a codebase that was not ready
+
+**EN:** Speed without deep modules, lint constraints, and verification multiplies entropy. This skill encodes a portable standard (P1–P10) and an actionable checklist (S1–S34) in EN+IT.
+
+**IT:** La velocità senza moduli profondi, vincoli lint e verifica moltiplica l’entropia. Questa skill codifica uno standard portabile (P1–P10) e una checklist (S1–S34) in EN+IT.
+
+### #2: One process does not fit every project aim
+
+**EN:** An ops platform and a marketing site share principle IDs; rows may be `N/A` when the aim does not need them. Consistency without false requirements.
+
+**IT:** Una piattaforma ops e un sito marketing condividono gli ID di principio; le righe possono essere `N/A` se l’obiettivo non le richiede. Coerenza senza requisiti falsi.
+
+---
+
+## Agent skills
+
+### Engineering ([skills/engineering](./skills/engineering/))
+
+#### User-invoked
+
+- **[software-engineer-level-codebase](./skills/engineering/software-engineer-level-codebase/SKILL.md)**: Adopt/audit/setup/deepen/harden/verify/brownfield-loop. Always ask decisions one at a time. [Principles EN+IT](./skills/engineering/software-engineer-level-codebase/PRINCIPLES.md) · [Suggestions EN+IT](./skills/engineering/software-engineer-level-codebase/SUGGESTIONS.md)
+
+### Companion skills (external)
+
+Full bilingual table with install links: **[COMPANION-SKILLS.md](./COMPANION-SKILLS.md)**
+
+| Stack | Link |
+|-------|------|
+| Matt Pocock | https://github.com/mattpocock/skills |
+| Impeccable | https://github.com/pbakaus/impeccable |
+| Design-an-interface / design systems | See companion doc |
+
+---
+
+## Repo layout (Matt Pocock-style)
+
+```text
+skills/
+  engineering/           # promoted skills
+    README.md
+    software-engineer-level-codebase/
+AGENTS.md                # how agents maintain this repo
+SCOPE.md                 # contribution bar
+GLOSSARY.md              # EN+IT terms
+CONTRIBUTING.md
+COMPANION-SKILLS.md      # recommended external skills + links
+CHANGELOG.md
+scripts/link-skills.sh
+.agents/install-block.md
 ```
 
-Invoke in the agent by name: **software-engineer-level-codebase**.
+---
 
-## Rollout across projects
+## Rollout across your projects
 
-Do **one project at a time**. Always question-first.
+| Step | EN | IT |
+|------|----|----|
+| 1 | Install this skill + companions | Installa questa skill + companion |
+| 2 | `adopt` → aim → gap matrix | `adopt` → obiettivo → matrice gap |
+| 3 | Optional `docs/agents/software-engineer-level-codebase.md` | Opzionale stesso file |
+| 4 | Fill confirmed gaps only | Colma solo gap confermati |
+| 5 | Fix skill friction here, then `git pull` + link | Fix friction qui, poi pull + link |
 
-| Step | Action |
-|------|--------|
-| 1 | Install / sync the skill (user-wide rsync above) |
-| 2 | Run mode **`adopt`** → confirm **aim** → gap matrix (report only) |
-| 3 | Optionally write `docs/agents/software-engineer-level-codebase.md` when confirmed |
-| 4 | Run **`setup` / `harden` / `verify` / `deepen`** only for gaps you confirm for that aim |
-| 5 | If the skill misfires → note friction → PR/fix this repo → re-sync mirrors |
+One project at a time. Question-first always.
 
-### Suggested project order
-
-1. Primary product / ops codebase (pilot — e.g. EV Repair Hub)
-2. Other product apps (configurators, academy platforms)
-3. Sites / brochure repos (expect more `N/A` principle rows)
-4. Experiments / prototypes (lighter bar; still adopt for consistency)
-
-### Consistency rule
-
-- Same principle IDs **P1–P10** in every gap matrix
-- Status may be `N/A` when the project's aim does not need that row — never drop a row silently
-- Fill only **missing/partial** items the user confirms for that aim
-
-## Modes (short)
-
-| Mode | When |
-|------|------|
-| `adopt` | First time in a project |
-| `audit` | Recurring health check |
-| `setup` | Add baseline stubs |
-| `deepen` | Architecture deepening |
-| `harden` | Lint / API constraints |
-| `verify` | Feature map + proof commands |
-| `brownfield-loop` | Continuous promises (not greenfield PMF) |
-
-## Principles
-
-See [`skills/software-engineer-level-codebase/PRINCIPLES.md`](./skills/software-engineer-level-codebase/PRINCIPLES.md) (P1–P10).
-
-## Pilot notes (2026-12-13)
-
-First adopt on Whoolt EV Repair Hub recorded gaps in-repo under `docs/agents/software-engineer-level-codebase.md`. Skill friction fixed in this repo:
-
-- Resolve GitHub owner from `gh` / remotes (do not hardcode)
-- Gap template ships **inside** the skill package so `~/.cursor/skills` mirrors are complete
+---
 
 ## License
 
-Private repository — all rights reserved unless otherwise noted.
+[MIT](./LICENSE)
