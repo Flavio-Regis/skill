@@ -14,7 +14,7 @@ Canonical skills repo for **Software-Engineer-Level-Codebase** — a portable, q
 
 ```bash
 # clone or pull
-git clone git@github.com:dropflavioregis-debug/skill.git ~/cursor/skill
+git clone git@github.com:Flavio-Regis/skill.git ~/cursor/skill
 
 # mirror into Cursor + agents skill roots
 mkdir -p ~/.cursor/skills ~/.agents/skills

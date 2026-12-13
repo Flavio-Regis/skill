@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Raise a codebase to a **software-engineer-level** standard for humans and AI agents: deep modules, enforceable constraints, verification before automation, thin harnesses, aim-aware gaps.
 
-Canonical source: `https://github.com/dropflavioregis-debug/skill`
+Canonical source: `https://github.com/Flavio-Regis/skill`
 
 ## Hard rules
 
