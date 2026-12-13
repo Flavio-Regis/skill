@@ -58,7 +58,7 @@ This repo does **not** vendor third-party trees. Install:
 
 ### 3. Run `software-engineer-level-codebase`
 
-In your agent, invoke **`software-engineer-level-codebase`**. First time in a project: mode **`adopt`** (confirm aim → gap matrix, report only).
+In your agent, invoke **`software-engineer-level-codebase`**. The skill **must** open the host native question UI when available (Cursor `AskQuestion`, Claude `AskUserQuestion`, etc.) for intake. First time in a project: mode **`adopt`**. To improve agent readiness after adopt: scope **agent environment + architecture seams**.
 
 ---
 

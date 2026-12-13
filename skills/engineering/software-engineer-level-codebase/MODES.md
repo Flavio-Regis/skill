@@ -27,9 +27,10 @@ Use [PRINCIPLES.md](PRINCIPLES.md) IDs (`P1`…`P10`) and optional [SUGGESTIONS.
 ### Steps
 
 1. From a prior audit or a quick scan, list missing baseline items (glossary stub, detection-patterns file, risk-tier note, feature-map stub, agent-docs pointer).
-2. Propose exact paths (one batch); wait for confirm.
-3. Write only confirmed files with minimal stubs that reference principle IDs.
-4. If lint tooling exists and user confirmed, add **one** sample enforceable rule or document how to add it—do not flood the config.
+2. If scope is **agent environment + architecture seams**, prioritize: `detection-patterns` doc, risk-tiers note, AGENTS/skills pointer hygiene (P4, P6, P9). Ask path confirm via **native question UI** ([QUESTION-UI.md](QUESTION-UI.md)).
+3. Propose exact paths (one batch); wait for confirm.
+4. Write only confirmed files with minimal stubs that reference principle IDs (EN+IT short labels OK).
+5. If lint tooling exists and user confirmed, add **one** sample enforceable rule or document how to add it. Do not flood the config.
 
 **Done when:** confirmed stubs exist on disk; user knows what is still missing.
 

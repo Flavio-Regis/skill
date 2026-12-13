@@ -1,0 +1,5 @@
+interface:
+  display_name: "Software-Engineer-Level Codebase"
+  short_description: "Adopt/audit/harden AI-ready codebases (EN+IT); native question UI"
+policy:
+  allow_implicit_invocation: false

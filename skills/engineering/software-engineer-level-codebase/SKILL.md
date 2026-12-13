@@ -13,13 +13,13 @@ Canonical source: `https://github.com/Flavio-Regis/skill`
 ## Hard rules
 
 1. **No edits** until intake is complete and the user confirms mode + scope + risk.
-2. Ask **one question at a time**; recommend a default each time. Never dump a questionnaire.
+2. Ask **one question at a time** via the host **native question UI** when available (Cursor `AskQuestion`, Claude `AskUserQuestion`, or equivalent). See [QUESTION-UI.md](QUESTION-UI.md). Recommend a default each time. Never dump a full questionnaire in plain chat if a picker exists.
 3. **Look up facts** in the repo; only ask for **decisions**.
-4. Prefer **environment** changes (lint, layout, tests, scripts) over prompt bloat.
+4. Prefer **environment** changes (lint, layout, tests, scripts, seams) over prompt bloat. Default high-value scope: **agent environment + architecture seams**.
 5. Order: **constrain (lint/API) → clean copyable slop → verification → then** automation talk.
 6. If this skill is ambiguous or you skip a gate: **stop**, propose a fix to this skill in the `skill` repo, then continue.
 
-Load [INTAKE.md](INTAKE.md), then the mode file sections in [MODES.md](MODES.md). Principles (EN+IT): [PRINCIPLES.md](PRINCIPLES.md). Actionable checklist (EN+IT): [SUGGESTIONS.md](SUGGESTIONS.md). Adopt flow: [ADOPT.md](ADOPT.md).
+Load [QUESTION-UI.md](QUESTION-UI.md) + [INTAKE.md](INTAKE.md), then [MODES.md](MODES.md). Principles (EN+IT): [PRINCIPLES.md](PRINCIPLES.md). Suggestions (EN+IT): [SUGGESTIONS.md](SUGGESTIONS.md). Adopt: [ADOPT.md](ADOPT.md).
 
 ## Process
 
